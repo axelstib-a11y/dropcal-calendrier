@@ -1,0 +1,215 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//dropcal//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sessions dropping odds
+X-WR-TIMEZONE:Europe/Paris
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:drop-5d78a409fef7@dropcal
+DTSTAMP:20261231T143923Z
+DTSTART:20270101T140000Z
+DTEND:20270101T150000Z
+SUMMARY:Drop · 23 matchs (Foot 23)
+DESCRIPTION:15:00 · Foot · Saudi Pro League — Neom – Al-Ahli\n16:00 
+ · Foot · Championship — Birmingham City – Portsmouth\n16:00 · Foot 
+ · Championship — Derby County – Blackburn Rovers\n16:00 · Foot · Ch
+ ampionship — Wrexham AFC – Bolton Wanderers\n16:00 · Foot · Champion
+ ship — Bristol City – West Ham United\n16:00 · Foot · Championship 
+ — Southampton – Cardiff City\n16:00 · Foot · Championship — Swanse
+ a City – Charlton Athletic\n16:00 · Foot · Championship — Norwich Ci
+ ty – Lincoln City\n16:00 · Foot · Championship — Middlesbrough – P
+ reston North End\n16:00 · Foot · Championship — Watford – Queens Par
+ k Rangers\n16:00 · Foot · Championship — West Bromwich Albion – Stok
+ e City\n16:00 · Foot · League 1 — Barnsley – Notts County\n16:00 · 
+ Foot · League 1 — Wigan Athletic – Bradford City\n16:00 · Foot · Le
+ ague 1 — Bromley FC – Stevenage\n16:00 · Foot · League 1 — Sheffie
+ ld Wednesday – Huddersfield Town\n16:00 · Foot · League 1 — Wycombe 
+ Wanderers – Leicester City\n16:00 · Foot · League 1 — Leyton Orient 
+ – Oxford United\n16:00 · Foot · League 1 — Reading – Milton Keynes
+  Dons\n16:00 · Foot · League 1 — Wimbledon – Peterborough United\n16
+ :00 · Foot · League 2 — Rochdale – Chesterfield FC\n16:00 · Foot ·
+  League 2 — Colchester United – Rotherham United\n16:00 · Foot · Lea
+ gue 2 — Crewe Alexandra – Oldham Athletic\n16:00 · Foot · League 2 
+ — York City – Salford City
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Session de dropping odds
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:drop-17d288ea7a84@dropcal
+DTSTAMP:20261231T143923Z
+DTSTART:20270102T140000Z
+DTEND:20270102T150000Z
+SUMMARY:Drop · 18 matchs (Foot 18)
+DESCRIPTION:15:00 · Foot · Serie A - Italy — Fiorentina – Lazio\n15:0
+ 0 · Foot · Serie A - Italy — Torino – Venezia\n15:55 · Foot · Saud
+ i Pro League — Diriyah Club – Al-Shabab\n16:00 · Foot · League 1 —
+  Stockport County FC – Burton Albion\n16:00 · Foot · League 1 — Camb
+ ridge United – Mansfield Town\n16:00 · Foot · League 1 — Plymouth Ar
+ gyle – Luton\n16:00 · Foot · League 2 — Northampton Town – Bristol
+  Rovers\n16:00 · Foot · League 2 — Gillingham – Exeter City\n16:00 
+ · Foot · EPL — Brentford – Crystal Palace\n16:00 · Foot · EPL — 
+ Liverpool – Coventry City\n16:00 · Foot · EPL — Nottingham Forest 
+ – Fulham\n16:00 · Foot · EPL — Sunderland – Hull City\n16:00 · Fo
+ ot · Premiership - Scotland — Falkirk F.C. – Hibernian\n16:00 · Foot
+  · Premiership - Scotland — Hearts – Kilmarnock\n16:00 · Foot · Pre
+ miership - Scotland — Motherwell – St Johnstone\n16:15 · Foot · La L
+ iga - Spain — Levante – Valencia\n16:15 · Foot · La Liga 2 - Spain 
+ — Girona FC – Sabadell FC\n17:00 · Foot · Ligue 1 - France — Brest
+  – Marseille
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Session de dropping odds
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:drop-9fa6e242cd3e@dropcal
+DTSTAMP:20261231T143923Z
+DTSTART:20270102T170000Z
+DTEND:20270102T180000Z
+SUMMARY:Drop · 10 matchs (Foot 10)
+DESCRIPTION:18:00 · Foot · Serie A - Italy — AS Roma – Frosinone\n18:
+ 30 · Foot · EPL — Bournemouth – Aston Villa\n18:30 · Foot · La Lig
+ a - Spain — Real Sociedad – CA Osasuna\n18:30 · Foot · La Liga 2 - S
+ pain — Real Valladolid CF – Burgos CF\n19:00 · Foot · Ligue 2 - Fran
+ ce — USL Dunkerque – Boulogne\n19:00 · Foot · Ligue 2 - France — C
+ lermont – Pau FC\n19:00 · Foot · Ligue 2 - France — Dijon – Nantes
+ \n19:00 · Foot · Ligue 2 - France — Grenoble – Sochaux\n19:00 · Foo
+ t · Ligue 2 - France — Montpellier – Guingamp\n19:00 · Foot · Ligue
+  2 - France — Rodez AF – Red Star
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Session de dropping odds
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:drop-131f0c339bc7@dropcal
+DTSTAMP:20261231T143923Z
+DTSTART:20270102T190000Z
+DTEND:20270102T200000Z
+SUMMARY:Drop · 9 matchs (Foot 8\, Hockey 1)
+DESCRIPTION:20:45 · Foot · Serie A - Italy — Monza – AC Milan\n21:00 
+ · Hockey · AHL — Laval Rocket – Hartford Wolf Pack\n21:00 · Foot ·
+  Ligue 1 - France — AS Monaco – Nice\n21:00 · Foot · Ligue 1 - Franc
+ e — Toulouse – Angers\n21:00 · Foot · Ligue 1 - France — Lorient 
+ – Auxerre\n21:00 · Foot · Ligue 1 - France — Troyes – Rennes\n21:0
+ 0 · Foot · La Liga - Spain — Espanyol – Barcelona\n21:00 · Foot · 
+ La Liga 2 - Spain — Granada CF – Almería\n21:30 · Foot · Primeira L
+ iga - Portugal — Sporting Lisbon – Santa Clara
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Session de dropping odds
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:drop-8d1de830b149@dropcal
+DTSTAMP:20261231T143923Z
+DTSTART:20270103T133000Z
+DTEND:20270103T140000Z
+SUMMARY:Drop · 5 matchs (Foot 5)
+DESCRIPTION:15:00 · Foot · EPL — Chelsea – Newcastle United\n15:00 ·
+  Foot · Ligue 1 - France — Le Mans FC – Lyon\n15:00 · Foot · Serie 
+ A - Italy — Udinese – Atalanta BC\n15:00 · Foot · Serie A - Italy 
+ — Como – Lecce\n15:30 · Foot · Premiership - Scotland — St Mirren 
+ – Aberdeen
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Session de dropping odds
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:drop-18c3371c91d0@dropcal
+DTSTAMP:20261231T143923Z
+DTSTART:20270103T163000Z
+DTEND:20270103T170000Z
+SUMMARY:Drop · 6 matchs (Foot 6)
+DESCRIPTION:17:30 · Foot · EPL — Manchester City – Tottenham Hotspur\
+ n18:00 · Foot · Serie A - Italy — Parma – Napoli\n18:30 · Foot · L
+ a Liga - Spain — Real Racing Club de Santander – Athletic Bilbao\n18:3
+ 0 · Foot · La Liga - Spain — Málaga – Elche CF\n18:30 · Foot · La
+  Liga 2 - Spain — Oviedo – CD Castellón\n18:30 · Foot · La Liga 2 -
+  Spain — Las Palmas – Tenerife
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Session de dropping odds
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:drop-e2781aec83ca@dropcal
+DTSTAMP:20261231T143923Z
+DTSTART:20270103T193000Z
+DTEND:20270103T194500Z
+SUMMARY:Drop · 5 matchs (Foot 5)
+DESCRIPTION:20:45 · Foot · Ligue 1 - France — RC Lens – Paris Saint G
+ ermain\n20:45 · Foot · Serie A - Italy — Bologna – Juventus\n21:00 
+ · Foot · La Liga - Spain — Celta Vigo – Deportivo La Coruña\n21:00 
+ · Foot · La Liga 2 - Spain — Mallorca – Sporting Gijón\n21:30 · Fo
+ ot · Primeira Liga - Portugal — Vitória SC – Rio Ave FC
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Session de dropping odds
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:drop-000eb1270ba4@dropcal
+DTSTAMP:20261231T143923Z
+DTSTART:20270104T190000Z
+DTEND:20270104T194500Z
+SUMMARY:Drop · 6 matchs (Foot 6)
+DESCRIPTION:20:45 · Foot · Ligue 2 - France — Annecy FC – Saint Etien
+ ne\n20:45 · Foot · Ligue 2 - France — Metz – Nancy\n20:45 · Foot ·
+  Ligue 2 - France — Stade de Reims – Stade Lavallois\n21:00 · Foot ·
+  La Liga - Spain — Real Betis – Alavés\n21:00 · Foot · La Liga 2 - 
+ Spain — CD Eldense – AD Ceuta FC\n21:15 · Foot · Primeira Liga - Por
+ tugal — Estoril – CS Maritimo
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Session de dropping odds
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:drop-6cdd8053c7df@dropcal
+DTSTAMP:20261231T143923Z
+DTSTART:20270105T184500Z
+DTEND:20270105T193000Z
+SUMMARY:Drop · 6 matchs (Foot 6)
+DESCRIPTION:20:30 · Foot · EPL — Arsenal – Brentford\n20:30 · Foot 
+ · EPL — Everton – Aston Villa\n20:30 · Foot · EPL — Brighton and 
+ Hove Albion – Bournemouth\n20:30 · Foot · EPL — Nottingham Forest 
+ – Hull City\n20:45 · Foot · Serie A - Italy — AC Milan – Fiorentin
+ a\n21:15 · Foot · EPL — Sunderland – Liverpool
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Session de dropping odds
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:drop-7249c5b3bac3@dropcal
+DTSTAMP:20261231T143923Z
+DTSTART:20270106T191500Z
+DTEND:20270106T193000Z
+SUMMARY:Drop · 5 matchs (Foot 5)
+DESCRIPTION:20:30 · Foot · EPL — Crystal Palace – Chelsea\n20:30 · F
+ oot · EPL — Ipswich Town – Coventry City\n20:30 · Foot · EPL — Fu
+ lham – Tottenham Hotspur\n20:45 · Foot · Serie A - Italy — Lazio –
+  Inter Milan\n21:15 · Foot · EPL — Leeds United – Manchester City
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Session de dropping odds
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
